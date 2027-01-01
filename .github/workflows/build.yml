@@ -151,7 +151,7 @@ jobs:
 
       - name: Qodana - Code Inspection
         if: ${{ env.QODANA_TOKEN != '' }}
-        uses: JetBrains/qodana-action@v2026.2
+        uses: JetBrains/qodana-action@v2026.3
         with:
           cache-default-branch-only: true
 
